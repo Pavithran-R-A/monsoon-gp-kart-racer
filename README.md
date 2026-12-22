@@ -11,7 +11,7 @@ no network requests.
 
 ## Controls
 - Drive: W A S D or arrow keys (Enter starts)
-- Drift: Shift
+- Drift: Shift · Nitro: Space (drift to refill) · Banana peel: B
 - Pause: P or Esc · Restart: R · Mute: M · Help: H
 
 ## Game
