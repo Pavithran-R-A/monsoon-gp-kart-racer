@@ -18,7 +18,7 @@ no network requests.
 3 laps against 3 AI rivals (Meera, Arjun, Divya) on a closed circuit.
 Position/lap/time/speed HUD, minimap, countdown, boost pads, oil slicks
 (spin-out), off-road slowdown, kart collisions, capped rubber-banding so
-player skill matters, results table and instant restart. Sound (WebAudio
+player skill matters, results table, instant restart, animated monsoon rain, wet-track sheen and puddles, red/white kerbs, grandstand with crowd and bunting, palm trees, spray particles, drift skid marks, numbered karts with spoilers, and on-screen touch controls. Sound (WebAudio
 beeps) only after a user gesture; M mutes.
 
 ## Submission status (22 Dec 2026)
